@@ -11,6 +11,14 @@
   },
   "customizations": {
     "codespaces": {
+      "repositories": {
+        "usuario/repositorio": {
+          "permissions": {
+            "contents": "read",
+            "issues": "write"
+          }
+        }
+      }
       "openFiles": [
         "src/App.jsx"
       ]
